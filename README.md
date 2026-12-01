@@ -1,7 +1,31 @@
 # 💫 About Me:
 Hi 👋 I'm Rajat Singh,
-— a recent B.Tech Computer Science graduate with a strong command of Java and a solid DSA foundation, which shaped my problem-solving skills and ability to write optimized, scalable code.<br><br>🚀 Current Focus : -<br>Android App Development (Kotlin)<br>JetPack Compose(Learning)<br>MVVM Architecture | UI-focused Development<br><br><br>💡 I chose Java to master the fundamentals, Kotlin for industry-standard Android development, and now exploring JetPack Compose to strengthen my Logic and UI skills.
 
+A recent B.Tech Computer Science graduate and Java developer with a solid DSA foundation (100+ problems solved), who learns by building real, working systems.
+
+## 🚀 Current Focus
+- Backend development with Java (REST APIs, authentication, security)
+- Building full-stack projects without heavy frameworks to understand how things work under the hood
+- Preparing for SDE and Java Developer roles
+
+## 💻 What I've Built
+- **Job Application Tracker**: Full-stack app in Java 17 (JDK HttpServer + SQLite) with 19 REST endpoints, email OTP verification, PBKDF2 hashing, and JWT auth with refresh-token rotation and reuse detection. Integrates the Gemini API for AI-generated follow-up emails.
+- **Coffee Shop Automation System**: Java Swing desktop app with JDBC, MySQL and JFreeChart sales analytics.
+- **Productivity Tools Suite**: Offline typing trainer, Resume ATS Checker and local-first job tracker in pure JavaScript.
+
+## 🛠️ Tech Stack
+**Languages:** Java, SQL, JavaScript
+**Backend:** REST APIs, JDK HttpServer, JDBC, SQLite, MySQL, Gson
+**Security:** JWT, Refresh Token Rotation, PBKDF2, Rate Limiting
+**Tools:** Git, GitHub, Maven, IntelliJ IDEA, VS Code, Postman
+
+## 💡 Philosophy
+I chose Java to master the fundamentals, and I build security, validation and clean design in from the start, not as an afterthought.
+
+## 📫 Let's Connect
+Open to SDE, Java Developer and Backend Developer roles.
+- LinkedIn: Rajat Singh
+- Email: irajat111@gmail.com
 
 ## 🌐 Socials:
 [![LeetCode](https://img.shields.io/badge/LeetCode-%23FFA116.svg?logo=leetcode&logoColor=white)](https://leetcode.com/u/irajat_1/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:irajat111@gmail.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/rajat-singh-937aa2338/) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/direct/t/17843102537916980/?__pwa=1) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/https://in.pinterest.com/) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@https://www.youtube.com/@Anime.world7) 
